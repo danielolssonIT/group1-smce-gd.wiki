@@ -18,8 +18,8 @@ b: saturation of blue in RGB pixel color (0-255)
 
 # Car Config File
 
-(vehicle_config.json)
-`{  
+(vehicle_config.json)  
+{  
   "from_scratch": true,  
   "vehicle": "RayCar",  
   "slots": {  
@@ -87,11 +87,11 @@ b: saturation of blue in RGB pixel color (0-255)
       "direction_pin": 39  
     }  
   }  
-}`
+}
 
 # Example of usage in sketch file
 
-`#include <ArduinoGraphics.h>
+#include <ArduinoGraphics.h>
 #include <MKRRGBMatrix.h>
 
 void setup() {
@@ -141,4 +141,4 @@ MATRIX.set(8, 6, 255, 255, 0);
 MATRIX.endDraw();
 
 delay(1000);
-}`
+}
