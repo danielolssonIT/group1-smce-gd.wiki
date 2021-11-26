@@ -9,12 +9,12 @@ Currently at the time of writing it is not possible to use both the camera and d
 
 The MKRRGBMatrix class provides a MATRIX instance that can be used to call methods that affect the framebuffer. To enable the screen, _MATRIX.begin()_ must be called, and to turn off the screen _MATRIX.end()_ can be called. To start writing to the screen _MATRIX.beginDraw()_ must be called, and once it has been called the _MATRIX.set(x, y, r, g, b)_ can be used to set individual pixels to a certain RGB color. Nothing will be written to the framebuffer until _MATRIX.endDraw()_ is called, which will write it all at once for efficiency.
 
-_MATRIX.set(x, y, r, g, b)_ arguments: 
-x: x-coordinate of the pixel (0-11 for standard MKRRGBMatrix)
-y: y-coordinate of the pixel (0-6 for standard MKRRGBMatrix)
-r: saturation of red in RGB pixel color (0-255)
-g: saturation of green in RGB pixel color (0-255)
-b: saturation of blue in RGB pixel color (0-255)
+_MATRIX.set(x, y, r, g, b)_ arguments:  
+x: x-coordinate of the pixel (0-11 for standard MKRRGBMatrix)  
+y: y-coordinate of the pixel (0-6 for standard MKRRGBMatrix)  
+r: saturation of red in RGB pixel color (0-255)  
+g: saturation of green in RGB pixel color (0-255)  
+b: saturation of blue in RGB pixel color (0-255)  
 
 # Car Config File
 
