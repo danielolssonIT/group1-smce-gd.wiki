@@ -95,7 +95,7 @@ b: saturation of blue in RGB pixel color (0-255)
 #include <MKRRGBMatrix.h>
 
 void setup() {
-MATRIX.begin();
+MATRIX.begin();  
 delay(1); 
 }
 
@@ -103,19 +103,19 @@ void loop() {
 
 MATRIX.beginDraw();
 
-MATRIX.set(3, 6, 0, 0, 0);
+MATRIX.set(3, 6, 0, 0, 0);  
 MATRIX.set(8, 6, 0, 0, 0);
 
 //Eyes of smiley
-MATRIX.set(3, 1, 255, 255, 0);
+MATRIX.set(3, 1, 255, 255, 0);  
 MATRIX.set(8, 1, 255, 255, 0);
 
 // Mouth of smiley
-MATRIX.set(3, 4, 255, 255, 0);
-MATRIX.set(4, 5, 255, 255, 0);
-MATRIX.set(5, 5, 255, 255, 0);
-MATRIX.set(6, 5, 255, 255, 0);
-MATRIX.set(7, 5, 255, 255, 0);
+MATRIX.set(3, 4, 255, 255, 0);  
+MATRIX.set(4, 5, 255, 255, 0);  
+MATRIX.set(5, 5, 255, 255, 0);  
+MATRIX.set(6, 5, 255, 255, 0);  
+MATRIX.set(7, 5, 255, 255, 0);  
 MATRIX.set(8, 4, 255, 255, 0);
 
 MATRIX.endDraw();
@@ -123,19 +123,19 @@ delay(1000);
 
 MATRIX.beginDraw();
 
-MATRIX.set(3, 4, 0, 0, 0);
+MATRIX.set(3, 4, 0, 0, 0);  
 MATRIX.set(8, 4, 0, 0, 0);
 
 //Eyes of smiley
-MATRIX.set(3, 1, 255, 255, 0);
+MATRIX.set(3, 1, 255, 255, 0);  
 MATRIX.set(8, 1, 255, 255, 0);
 
 // Mouth of smiley
-MATRIX.set(3, 6, 255, 255, 0);
-MATRIX.set(4, 5, 255, 255, 0);
-MATRIX.set(5, 5, 255, 255, 0);
-MATRIX.set(6, 5, 255, 255, 0);
-MATRIX.set(7, 5, 255, 255, 0);
+MATRIX.set(3, 6, 255, 255, 0);  
+MATRIX.set(4, 5, 255, 255, 0);  
+MATRIX.set(5, 5, 255, 255, 0);  
+MATRIX.set(6, 5, 255, 255, 0);  
+MATRIX.set(7, 5, 255, 255, 0);  
 MATRIX.set(8, 6, 255, 255, 0);
 
 MATRIX.endDraw();
