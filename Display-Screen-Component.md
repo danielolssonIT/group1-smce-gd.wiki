@@ -18,7 +18,7 @@ b: saturation of blue in RGB pixel color (0-255)
 
 # Car Config File
 
-_(vehicle_config.json)_
+_(vehicle_config.json)_  
 {  
   "from_scratch": true,  
   "vehicle": "RayCar",  
