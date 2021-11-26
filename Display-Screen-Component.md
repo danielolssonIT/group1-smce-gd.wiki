@@ -96,7 +96,7 @@ _(vehicle_config.json)_
 
 void setup() {  
 MATRIX.begin();  
-delay(1); 
+delay(1);  
 }
 
 void loop() {
