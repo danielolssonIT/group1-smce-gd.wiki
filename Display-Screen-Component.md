@@ -19,74 +19,74 @@ b: saturation of blue in RGB pixel color (0-255)
 # Car Config File
 
 (vehicle_config.json)
-`{
-  "from_scratch": true,
-  "vehicle": "RayCar",
-  "slots": {
-    "Front": {
-      "class": "AnalogRaycast",
-      "name": "Front Infrared",
-      "props": {
-        "pin": 0
-      }
-    },
-    "FrontTop": {
-      "class": "UltraSonic",
-      "name": "Front UltraSonic",
-      "props": {
-        "trigger_pin": 6,
-        "echo_pin": 7
-      }
-    },
-    "Left": {
-      "class": "AnalogRaycast",
-      "name": "Left Infrared",
-      "props": {
-        "pin": 1
-      }
-    },
-    "Right": {
-      "class": "AnalogRaycast",
-      "name": "Right Infrared",
-      "props": {
-        "pin": 2
-      }
-    },
-    "Back": {
-      "class": "AnalogRaycast",
-      "name": "Back Infrared",
-      "props": {
-        "pin": 3
-      }
-    },
-    "Logo": {
-      "class": "ScreenBuffer",
-      "name": "DisplayScreen"
-    }
-  },
-  "builtin": {
-    "Left BrushedMotor": {
-      "forward_pin": 12,
-      "backward_pin": 14,
-      "enable_pin": 13
-    },
-    "Right BrushedMotor": {
-      "forward_pin": 25,
-      "backward_pin": 26,
-      "enable_pin": 27
-    },
-    "Gyroscope" : {
-      "pin": 255
-    },
-    "Left Odometer": {
-      "distance_pin": 35,
-      "direction_pin": 34
-    },
-    "Right Odometer": {
-      "distance_pin": 36,
-      "direction_pin": 39
-    }
-  }
+`{  
+  "from_scratch": true,  
+  "vehicle": "RayCar",  
+  "slots": {  
+    "Front": {  
+      "class": "AnalogRaycast",  
+      "name": "Front Infrared",  
+      "props": {  
+        "pin": 0  
+      }  
+    },  
+    "FrontTop": {  
+      "class": "UltraSonic",  
+      "name": "Front UltraSonic",  
+      "props": {  
+        "trigger_pin": 6,  
+        "echo_pin": 7  
+      }  
+    },  
+    "Left": {  
+      "class": "AnalogRaycast",  
+      "name": "Left Infrared",  
+      "props": {  
+        "pin": 1  
+      }  
+    },  
+    "Right": {  
+      "class": "AnalogRaycast",  
+      "name": "Right Infrared",  
+      "props": {  
+        "pin": 2  
+      }  
+    },  
+    "Back": {  
+      "class": "AnalogRaycast",  
+      "name": "Back Infrared",  
+      "props": {  
+        "pin": 3  
+      }  
+    },  
+    "Logo": {  
+      "class": "ScreenBuffer",  
+      "name": "DisplayScreen"  
+    }  
+  },  
+  "builtin": {  
+    "Left BrushedMotor": {  
+      "forward_pin": 12,  
+      "backward_pin": 14,  
+      "enable_pin": 13  
+    },  
+    "Right BrushedMotor": {  
+      "forward_pin": 25,  
+      "backward_pin": 26,  
+      "enable_pin": 27  
+    },  
+    "Gyroscope" : {  
+      "pin": 255  
+    },  
+    "Left Odometer": {  
+      "distance_pin": 35,  
+      "direction_pin": 34  
+    },  
+    "Right Odometer": {  
+      "distance_pin": 36,  
+      "direction_pin": 39  
+    }  
+  }  
 }`
 
 # Example of usage in sketch file
